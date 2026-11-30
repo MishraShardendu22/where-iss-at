@@ -60,7 +60,7 @@ const AboutMe = () => {
                   </TouchableOpacity>
                   <TouchableOpacity 
                     style={styles.linkButton} 
-                    onPress={() => openLink('https://www.linkedin.com/in/shardendumishra22/')}
+                    onPress={() => openLink('https://www.linkedin.com/in/mishrashardendu22/')}
                   >
                     <MaterialCommunityIcons name="linkedin" size={20} color="#F3F4F6" />
                     <Text style={styles.linkText}>LinkedIn</Text>
